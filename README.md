@@ -39,5 +39,5 @@ For each program that's ran, there will be two plots named '(plot type)_plot1.pn
 
 ## Authors
 
-Audrey Lee
-Skylar Webster
+* Audrey Lee
+* Skylar Webster
